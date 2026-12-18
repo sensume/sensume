@@ -1,0 +1,148 @@
+{
+	"version": 1,
+	"generatedAt": "2026-12-18T15:28:35.986Z",
+	"shardSize": 100,
+	"shards": 1,
+	"labels": [
+		{
+			"name": "accessibility",
+			"color": "f143ab",
+			"description": "Barrier affecting people with disabilities"
+		},
+		{
+			"name": "bug",
+			"color": "d73a4a",
+			"description": "Something isn't working"
+		},
+		{
+			"name": "code",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "demo",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "diagrams",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "documentation",
+			"color": "0075ca",
+			"description": "Improvements or additions to documentation"
+		},
+		{
+			"name": "duplicate",
+			"color": "cfd3d7",
+			"description": "This issue or pull request already exists"
+		},
+		{
+			"name": "dynamic",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "enhancement",
+			"color": "a2eeef",
+			"description": "New feature or request"
+		},
+		{
+			"name": "good first issue",
+			"color": "7057ff",
+			"description": "Good for newcomers"
+		},
+		{
+			"name": "help wanted",
+			"color": "008672",
+			"description": "Extra attention is needed"
+		},
+		{
+			"name": "highlight",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "images",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "inline",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "invalid",
+			"color": "e4e669",
+			"description": "This doesn't seem right"
+		},
+		{
+			"name": "layout",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "lisp",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "lists",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "markdown",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "math",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "media",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "mermaid",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "notes",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "question",
+			"color": "d876e3",
+			"description": "Further information is requested"
+		},
+		{
+			"name": "run",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "text",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "tour",
+			"color": "ededed",
+			"description": null
+		},
+		{
+			"name": "wontfix",
+			"color": "ffffff",
+			"description": "This will not be worked on"
+		}
+	]
+}

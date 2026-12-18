@@ -1,0 +1,356 @@
+{
+	"version": 1,
+	"shard": 0,
+	"docs": [
+		{
+			"title": "Live Lisp",
+			"summary": "A small Lisp expression written in the text is evaluated when the page opens.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"lisp",
+				"dynamic"
+			],
+			"id": 17,
+			"createDate": "2026-12-18T15:24:27.000Z",
+			"updateDate": "2026-12-18T15:26:05.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Callouts, Tables and Quotes",
+			"summary": "Blocks that give a page structure.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [
+				17
+			],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"layout"
+			],
+			"id": 16,
+			"createDate": "2026-12-18T15:24:24.000Z",
+			"updateDate": "2026-12-18T15:25:59.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Mermaid Diagrams",
+			"summary": "Flowcharts and sequence diagrams from a fenced block.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"diagrams",
+				"mermaid"
+			],
+			"id": 15,
+			"createDate": "2026-12-18T15:24:21.000Z",
+			"updateDate": "2026-12-18T15:25:54.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Math with KaTeX and AsciiMath",
+			"summary": "Inline and block formulas, in LaTeX or AsciiMath.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"math"
+			],
+			"id": 14,
+			"createDate": "2026-12-18T15:24:18.000Z",
+			"updateDate": "2026-12-18T15:25:48.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Diagrams and Math",
+			"summary": "Formulas and diagrams written as text.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [
+				14,
+				15
+			],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"diagrams",
+				"math"
+			],
+			"id": 13,
+			"createDate": "2026-12-18T15:24:16.000Z",
+			"updateDate": "2026-12-18T15:25:42.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Sharing State Between Blocks",
+			"summary": "Blocks of one doc run in the same scope, so the second can use what the first stored.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"code",
+				"run"
+			],
+			"id": 12,
+			"createDate": "2026-12-18T15:24:13.000Z",
+			"updateDate": "2026-12-18T15:25:36.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Running JavaScript",
+			"summary": "A js block has a Run button; the output appears under it.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [
+				12
+			],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"code",
+				"run"
+			],
+			"id": 11,
+			"createDate": "2026-12-18T15:24:11.000Z",
+			"updateDate": "2026-12-18T15:25:31.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Syntax Highlighting and Line Marks",
+			"summary": "Name the language after the fence; add line numbers in braces to mark lines.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"code",
+				"highlight"
+			],
+			"id": 10,
+			"createDate": "2026-12-18T15:24:09.000Z",
+			"updateDate": "2026-12-18T15:25:24.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Code",
+			"summary": "Code blocks: highlighting, line marks and a Run button for JavaScript.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [
+				10,
+				11
+			],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"code"
+			],
+			"id": 9,
+			"createDate": "2026-12-18T15:24:07.000Z",
+			"updateDate": "2026-12-18T15:25:18.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Footnotes and Abbreviations",
+			"summary": "Notes at the bottom of the page and hover text for abbreviations.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"notes"
+			],
+			"id": 8,
+			"createDate": "2026-12-18T15:24:05.000Z",
+			"updateDate": "2026-12-18T15:25:13.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Images and Sizes",
+			"summary": "Pictures load lazily and can be sized in the link.",
+			"imageData": "https://octodex.github.com/images/minion.png",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"media",
+				"images"
+			],
+			"id": 7,
+			"createDate": "2026-12-18T15:24:02.000Z",
+			"updateDate": "2026-12-18T15:25:07.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Links, Images and Notes",
+			"summary": "Links, pictures, footnotes and abbreviations.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [
+				7,
+				8
+			],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"media"
+			],
+			"id": 6,
+			"createDate": "2026-12-18T15:24:00.000Z",
+			"updateDate": "2026-12-18T15:25:01.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Nested Lists in Depth",
+			"summary": "Four levels of the tree: this page is a sub page of a sub page of a sub page.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"lists"
+			],
+			"id": 5,
+			"createDate": "2026-12-18T15:23:58.000Z",
+			"updateDate": "2026-12-18T15:24:56.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Lists, Tasks and Definitions",
+			"summary": "Bullets, numbers, task lists and definition lists.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [
+				5
+			],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"lists"
+			],
+			"id": 4,
+			"createDate": "2026-12-18T15:23:56.000Z",
+			"updateDate": "2026-12-18T15:24:50.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Emphasis, Marks and Scripts",
+			"summary": "Bold, italic, strike, underline, marks, sub and superscript, emoji.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"text",
+				"inline"
+			],
+			"id": 3,
+			"createDate": "2026-12-18T15:23:54.000Z",
+			"updateDate": "2026-12-18T15:24:44.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Text and Typography",
+			"summary": "Inline formatting, lists and the small things around them.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [
+				3,
+				4
+			],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"markdown",
+				"text"
+			],
+			"id": 2,
+			"createDate": "2026-12-18T15:23:51.000Z",
+			"updateDate": "2026-12-18T15:24:38.000Z",
+			"format": "md",
+			"isDeleted": false
+		},
+		{
+			"title": "Sensume Markdown Tour",
+			"summary": "A guided tour of what a Sensume doc can show. Every page below is a sub page of this one.",
+			"imageData": "",
+			"version": "1.0.0",
+			"subPage": [
+				2,
+				6,
+				9,
+				13,
+				16
+			],
+			"enable": [
+				"toc"
+			],
+			"tag": [
+				"demo",
+				"markdown",
+				"tour"
+			],
+			"id": 1,
+			"createDate": "2026-12-18T15:23:49.000Z",
+			"updateDate": "2026-12-18T15:24:32.000Z",
+			"format": "md",
+			"isDeleted": false
+		}
+	]
+}
