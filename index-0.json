@@ -73,7 +73,7 @@
 			"isDeleted": false
 		},
 		{
-			"title": "Math with KaTeX and AsciiMath",
+			"title": "Math with KaTeX",
 			"summary": "Inline and block formulas, in LaTeX or AsciiMath.",
 			"imageData": "",
 			"version": "1.0.0",
@@ -86,7 +86,7 @@
 			],
 			"id": 14,
 			"createDate": "2026-12-18T15:24:18.000Z",
-			"updateDate": "2026-12-30T20:16:37.000Z",
+			"updateDate": "2026-12-30T20:17:05.000Z",
 			"format": "md",
 			"isDeleted": false
 		},
