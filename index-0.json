@@ -73,10 +73,10 @@
 			"isDeleted": false
 		},
 		{
-			"title": "Math with KaTeX",
+			"title": "Math with KaTeX and MathML",
 			"summary": "Inline and block formulas, in LaTeX .",
 			"imageData": "",
-			"version": "1.0.0",
+			"version": "1.0.1",
 			"subPage": [],
 			"enable": [
 				"toc"
@@ -86,7 +86,7 @@
 			],
 			"id": 14,
 			"createDate": "2026-12-18T15:24:18.000Z",
-			"updateDate": "2026-12-30T20:20:02.000Z",
+			"updateDate": "2026-12-30T20:20:53.000Z",
 			"format": "md",
 			"isDeleted": false
 		},
