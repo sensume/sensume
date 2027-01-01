@@ -297,7 +297,7 @@
 		},
 		{
 			"title": "Emphasis, Marks and Scripts",
-			"summary": "",
+			"summary": "Bold, italic, strike, underline, marks, sub and superscript, emoji.",
 			"imageData": "",
 			"version": "1.0.0",
 			"subPage": [],
@@ -311,7 +311,7 @@
 			],
 			"id": 3,
 			"createDate": "2026-12-18T15:23:54.000Z",
-			"updateDate": "2026-12-28T19:40:54.000Z",
+			"updateDate": "2027-01-01T13:31:22.000Z",
 			"format": "md",
 			"isDeleted": false
 		},
