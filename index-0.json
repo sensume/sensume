@@ -216,7 +216,7 @@
 		{
 			"title": "Images and Sizes",
 			"summary": "Pictures load lazily and can be sized in the link.",
-			"imageData": "https://octodex.github.com/images/minion.png",
+			"imageData": "https://octodex.github.com/images/minion.png \"Little Minion\"",
 			"version": "1.0.0",
 			"subPage": [],
 			"enable": [
@@ -229,7 +229,7 @@
 			],
 			"id": 7,
 			"createDate": "2026-12-18T15:24:02.000Z",
-			"updateDate": "2027-01-01T16:37:51.000Z",
+			"updateDate": "2027-01-01T16:43:40.000Z",
 			"format": "md",
 			"isDeleted": false
 		},
